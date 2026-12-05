@@ -1,9 +1,9 @@
 {
-  "versionName": "1.1.6",
-  "versionCode": 31,
+  "versionName": "1.1.7",
+  "versionCode": 32,
   "minimumSupportedVersionCode": 3,
   "releaseDate": "2026-12-05",
-  "releaseNotes": "EGYPT | Eclipse Companion 1.1.6 combines the existing Eclipse Companion Android app with the EGYPT travel and discovery experience in one signed update. Before the 2 August 2027 eclipse ends, the app opens directly into an Eclipse-only Luxor experience with a moving events ticker, countdown, Karnak-led imagery, NRIAG information and solar-viewing safety guidance. After the predicted partial phase ends at 14:35 EEST, it automatically opens the EGYPT travel hub. The post-eclipse app includes Explore Egypt, official attraction ticket channels, transport provider links, hotel-area searches, an indicative currency converter, visitor help, a community placeholder and EGYPT AI's bilingual offline travel knowledge guide. The original eclipse map, simulator, camera guide, viewing finder, lessons and safety tools remain available. Cloud generative AI (Groq with Gemini fallback), live ticketing, live transport inventory, hotel inventory and online community services are not connected in this Android release.",
-  "apkUrl": "https://raw.githubusercontent.com/brawlstarswewe111-arch/eclipse-companion-releases/main/Eclipse-Companion.apk?v=1.1.6",
-  "sha256": "4fb7d6fe7bfd6eb4d4efdf22f8fe80fe0b8f1487eb19b86cb1b28a5951375bc5"
+  "releaseNotes": "EGYPT | Eclipse Companion 1.1.7 improves the Eclipse-first experience and mobile usability. The launch page now links to every Eclipse tool: interactive map, GPS viewing finder, simulator, eclipse explainer, lessons and quizzes, camera guide, sky planner and journal, solar safety, offline AI guide, visitor/emergency help and app updates. Existing Eclipse Companion routes are accessible before the event using an Eclipse-specific menu and navigation. The moving event ticker and automatic transition to the EGYPT travel platform after the predicted partial phase ends at 14:35 EEST on 2 August 2027 remain in place. The language selector and top navigation now respect Android system safe areas, have larger touch targets, and avoid the notification/status and gesture areas. The release retains the existing Android package ID and signing certificate. Cloud generative AI (Groq/Gemini), live booking inventory and online community services remain unconnected.",
+  "apkUrl": "https://raw.githubusercontent.com/brawlstarswewe111-arch/eclipse-companion-releases/main/Eclipse-Companion.apk?v=1.1.7",
+  "sha256": "c6d3d7b8e605cfa961fba3f5bd10c8f157de92d7c45633a80e53abc67d57759a"
 }
