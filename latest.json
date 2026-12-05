@@ -1,9 +1,9 @@
-﻿{
-    "versionName":  "1.1.5",
-    "versionCode":  30,
-    "minimumSupportedVersionCode":  3,
-    "releaseDate":  "2026-11-23",
-    "releaseNotes":  "Eclipse Companion 1.1.5 introduces two complete visual themes: Solar Atlas, a bright daylight-first experience and the new default, and Eclipse Nocturne, a cinematic dark experience. Each theme has its own photography, surfaces, typography, navigation, controls and Android status-bar styling. Theme choice is saved between launches. Responsive layouts and automated checks cover phones, landscape, tablets and desktop. Existing astronomy, eclipse planning, learning, simulator, camera guidance, viewing safety and offline features remain included.",
-    "apkUrl":  "https://raw.githubusercontent.com/brawlstarswewe111-arch/eclipse-companion-releases/main/Eclipse-Companion.apk?v=1.1.5",
-    "sha256":  "930525036f411896b3e67795bd19732127442b9c9c153f49096119e6433a01c5"
+{
+  "versionName": "1.1.6",
+  "versionCode": 31,
+  "minimumSupportedVersionCode": 3,
+  "releaseDate": "2026-12-05",
+  "releaseNotes": "EGYPT | Eclipse Companion 1.1.6 combines the existing Eclipse Companion Android app with the EGYPT travel and discovery experience in one signed update. Before the 2 August 2027 eclipse ends, the app opens directly into an Eclipse-only Luxor experience with a moving events ticker, countdown, Karnak-led imagery, NRIAG information and solar-viewing safety guidance. After the predicted partial phase ends at 14:35 EEST, it automatically opens the EGYPT travel hub. The post-eclipse app includes Explore Egypt, official attraction ticket channels, transport provider links, hotel-area searches, an indicative currency converter, visitor help, a community placeholder and EGYPT AI's bilingual offline travel knowledge guide. The original eclipse map, simulator, camera guide, viewing finder, lessons and safety tools remain available. Cloud generative AI (Groq with Gemini fallback), live ticketing, live transport inventory, hotel inventory and online community services are not connected in this Android release.",
+  "apkUrl": "https://raw.githubusercontent.com/brawlstarswewe111-arch/eclipse-companion-releases/main/Eclipse-Companion.apk?v=1.1.6",
+  "sha256": "4fb7d6fe7bfd6eb4d4efdf22f8fe80fe0b8f1487eb19b86cb1b28a5951375bc5"
 }
